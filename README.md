@@ -1,4 +1,4 @@
-# PERF 0.5.2
+# PERF 0.5.3
 
 <p align="center">
   <img src="docs/images/hero.jpg" alt="PERF with its five themes: PERF Classic, Cosmos, Astronaut, Shinobi and Night Racer" width="100%">
@@ -69,6 +69,8 @@ Switch under **Settings → Appearance**, preview instantly, then click **Save s
     <td align="center"><img src="docs/images/theme-icons.png" alt="The five theme icons" width="90%"><br>Every theme ships with its own 3D icon.</td>
   </tr>
 </table>
+
+Each theme also has its own Overview layout: ring, speedometer, hairline or LED-segment gauges, the CPU, GPU and RAM cards side by side or stacked as full-width rows, plus its own corners, digits and number of columns.
 
 Six flat themes skip the artwork for a quieter look: **Studio** (grey with an orange accent), **Aurora** (teal and violet), **Amber** (warm amber), **Mono** (black and white), **Neon** (magenta and cyan) and **Terminal** (green phosphor).
 
