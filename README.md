@@ -1,4 +1,4 @@
-# PERF 0.5.1
+# PERF 0.5.2
 
 <p align="center">
   <img src="docs/images/hero.jpg" alt="PERF with its five themes: PERF Classic, Cosmos, Astronaut, Shinobi and Night Racer" width="100%">
@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>A clean, lightweight hardware monitor for Windows.</b><br>
-  CPU, GPU, RAM, storage, fans, battery and network in one window, with five illustrated themes,<br>
+  CPU, GPU, RAM, storage, fans, battery and network in one window, with five illustrated themes and six flat ones,<br>
   an always-on-top mini overlay, a 30-second temperature check and a self-reverting CPU cool-down.
 </p>
 
@@ -20,7 +20,7 @@
 <p align="center">
   <a href="https://github.com/tuanphat67/PERF/releases/latest"><b>⬇ Download PERF for Windows</b></a>
   &nbsp;·&nbsp; <a href="#install-in-one-minute">Install</a>
-  &nbsp;·&nbsp; <a href="#five-themes">Themes</a>
+  &nbsp;·&nbsp; <a href="#themes">Themes</a>
   &nbsp;·&nbsp; <a href="#faq">FAQ</a>
 </p>
 
@@ -39,7 +39,7 @@
 | 🪟 **Always-on-top mini overlay** | Sits in a screen corner or anywhere you drag it, on any display, and is click-through, so it never gets in the way of games or work. Show or hide it from anywhere with **Ctrl + Shift + O**. |
 | 🔍 **What's using my PC?** | Click the CPU, GPU or RAM tile to see the five apps using the most, grouped by name. |
 | 🎮 **Quick profiles** | Right-click the tray icon to switch between **Gaming** (overlay on, recording) and **Work** (overlay off). |
-| 🎨 **Five illustrated themes** | PERF Classic, Cosmos, Astronaut, Shinobi and Night Racer, each with its own artwork, icon and colour palette. |
+| 🎨 **Eleven themes** | Five illustrated (PERF Classic, Cosmos, Astronaut, Shinobi, Night Racer) and six flat ones (Studio, Aurora, Amber, Mono, Neon, Terminal). |
 | 🌐 **English and Vietnamese** | Switch the whole interface, overlay and tray menu instantly, no restart needed. |
 | 🔄 **One-click updates** | The version tag in the corner tells you when a new release is out and what's new in it. Click **Update now** and PERF downloads, verifies and installs it, then reopens. |
 | ❤️ **PC health** | See when Windows slows your CPU down and why (heat, battery or power limits), check every drive's health, see how much capacity your laptop battery has left, and compare the last 7 days. |
@@ -47,7 +47,7 @@
 | 🔒 **Honest and safe** | No made-up numbers: sensors that report nothing show *Not available*. PERF collects no personal data and never drives your fans. |
 | 🪶 **Lightweight** | Under 1% CPU while running in the background on our test laptop. Minimises to the system tray. |
 
-## Five themes
+## Themes
 
 Switch under **Settings → Appearance**, preview instantly, then click **Save settings**. The language selector lives in the same panel.
 
@@ -69,6 +69,8 @@ Switch under **Settings → Appearance**, preview instantly, then click **Save s
     <td align="center"><img src="docs/images/theme-icons.png" alt="The five theme icons" width="90%"><br>Every theme ships with its own 3D icon.</td>
   </tr>
 </table>
+
+Six flat themes skip the artwork for a quieter look: **Studio** (grey with an orange accent), **Aurora** (teal and violet), **Amber** (warm amber), **Mono** (black and white), **Neon** (magenta and cyan) and **Terminal** (green phosphor).
 
 > The theme screenshots use simulated data so every tile is filled. On a real machine, readings depend on the sensors your hardware exposes.
 
